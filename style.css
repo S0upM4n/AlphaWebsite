@@ -1,0 +1,94 @@
+.square {
+    width: 100px; 
+    height: 100px; 
+    background-color: rgb(212,179,100);
+    margin-bottom: 10px;
+    animation: spin 0.0001s linear infinite;
+    background-color: dodgerblue;
+  position: relative; /* Essential for 'top' property to work */
+  animation: bounce 0.2s infinite; /* Apply the animation */
+
+}
+#sqrt{
+    background-color: blueviolet;
+    animation: spin 0.5s linear infinite
+}
+#sqr{
+    background-color: yellowgreen;
+    animation: spin 0.00001s linear infinite
+
+}.triangle{
+ width: 0;
+  height: 0;
+    border-left: 100px solid transparent; /* Adjust size as needed */
+    border-right: 100px solid transparent; /* Adjust size as needed */
+ border-bottom: 200px solid greenyellow; /* Color and height of the triangle */
+ animation: spin 0.01s linear infinite
+}
+@keyframes spin {
+  0% {
+    transform: rotate(0deg); /* Start at 0 degrees */
+  }
+  100% {
+    transform: rotate(360deg); /* End at 360 degrees (a full rotation) */
+  }
+}@keyframes bounce {
+  0% {
+    top: 0;
+    animation-timing-function: ease-in; /* Slow start, then accelerate */
+  }
+  50% {
+    top: 150px; /* Adjust this value for desired bounce height */
+    animation-timing-function: ease-out; /* Fast start, then decelerate */
+  }
+  100% {
+    top: 0;
+    animation-timing-function: ease-in;
+  }
+}    .ci {
+        width: 100px; /* Set equal width and height */
+        height: 100px;
+        background-color: blue; /* Example background color */
+        border-radius: 50%; /* Makes it a circle */
+        border: solid 2px red;
+        position: relative
+
+    }
+    .uno{
+      margin: 10px;
+      width: 100px; /* Set equal width and height */
+        height: 100px;
+      padding: 5px;
+      border: double salmon 3px;
+      background-color: bisque;
+      box-sizing: content-box;
+    }
+        .dos{
+      margin: 10px;
+      width: 100px; 
+        height: 100px;
+      padding: 5px;
+      border: double salmon 3px;
+      background-color: blueviolet;
+      box-sizing: border-box;
+    }.tres{
+            margin: 10px;
+      width: 100px; 
+        height: 100px;
+      padding: 5px;
+      border: solid rgb(134, 170, 42) 3px;
+      background-color: gainsboro;
+      box-sizing: border-box;
+    }
+    section{
+      display: flex;
+      flex-direction: row;
+      border:double darkorange 5px;
+      background-color: darkolivegreen;
+      width: 1000px;
+      height: 1000px;
+      gap:200px;
+      justify-content: start;
+      align-content: start;
+      flex-wrap: wrap;
+    }
